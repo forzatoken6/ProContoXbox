@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <appSettings>
+        <!-- HD Rumble frequencies in Hz. BetterJoy defaults: 40 / 120. Strong preset: 160 / 320 -->
+        <add key="LowFreqRumble" value="160" />
+        <add key="HighFreqRumble" value="320" />
+        <add key="EnableRumble" value="true" />
+
+        <!-- Face button swaps: false = physical Xbox layout (Switch B->A), true = Nintendo label match (Switch A->A) -->
+        <add key="SwapAB" value="false" />
+        <add key="SwapXY" value="false" />
+
+        <!-- 12-bit analog stick center deadzone (0..2048, BetterJoy default: 200) -->
+        <add key="deadzone" value="200" />
+        <add key="deadzone2" value="200" />
+
+        <!-- Keep HOME button blue LED ring lit while connected -->
+        <add key="HomeLEDOn" value="true" />
+    </appSettings>
+</configuration>
