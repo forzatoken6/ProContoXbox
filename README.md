@@ -23,7 +23,7 @@ ProConToXbox is a lightweight controller translation tool that converts Nintendo
 - Windows
 - Nintendo Switch Pro Controller
 - Bluetooth or supported USB connection
-- ViGEmBus v1.22.0 or later
+- ViGEmBus v1.22.0 or later (Auto-installs if not installed already)
 
 ## Installation
 
