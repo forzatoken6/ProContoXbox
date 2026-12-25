@@ -67,6 +67,10 @@ Run `Uninstall.bat` and follow the prompts.
 - [Nintendo Switch Reverse Engineering](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering)
 - [BetterJoy](https://github.com/Davidobot/BetterJoy)
 
+## Security
+- Marked as safe by VirusTotal with a score of 0/66.#
+- Link: b527ea344ee96f4af0f5df8d816d249705b95abd35c922d1234f5637d3d8f4dd (type into VirusTotal search bar or test it yourself)
+- Open source, you can inspect the files yourself under 'Source'.
 ---
 
 **ProConToXbox** · Built for Windows.
