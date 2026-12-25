@@ -1,20 +1,29 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <configuration>
     <appSettings>
-        <!-- HD Rumble frequencies in Hz. BetterJoy defaults: 40 / 120. Strong preset: 160 / 320 -->
-        <add key="LowFreqRumble" value="160" />
-        <add key="HighFreqRumble" value="320" />
+        <!-- Rumble Settings (Live-reloaded automatically when you save this file!) -->
         <add key="EnableRumble" value="true" />
+        <!-- Overall vibration strength percentage (0 to 100). Default: 55 -->
+        <add key="RumbleIntensity" value="55" />
+        <!-- Low/High motor pitch in Hz. Default: 65 / 150 (Use 160 / 320 for heavy) -->
+        <add key="LowFreqRumble" value="65" />
+        <add key="HighFreqRumble" value="150" />
 
-        <!-- Face button swaps: false = physical Xbox layout (Switch B->A), true = Nintendo label match (Switch A->A) -->
+        <!-- Rapid-Fire Right Trigger (ZR) Settings (Toggle ON/OFF using the Capture button) -->
+        <add key="EnableRapidFire" value="true" />
+        <!-- Trigger pulse speed in milliseconds (Lower = Faster, e.g. 35 = ~14 shots/sec) -->
+        <add key="RapidFireSpeedMs" value="35" />
+
+        <!-- Button Layout (false = Xbox physical layout, true = Nintendo label match) -->
         <add key="SwapAB" value="false" />
         <add key="SwapXY" value="false" />
 
-        <!-- 12-bit analog stick center deadzone (0..2048, BetterJoy default: 200) -->
+        <!-- Analog Stick Center Deadzones (0 to 2048) -->
         <add key="deadzone" value="200" />
         <add key="deadzone2" value="200" />
 
-        <!-- Keep HOME button blue LED ring lit while connected -->
+        <!-- Controller LED & Power Options -->
         <add key="HomeLEDOn" value="true" />
+        <add key="HomeLongPowerOff" value="true" />
     </appSettings>
 </configuration>
